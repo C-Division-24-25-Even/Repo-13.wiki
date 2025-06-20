@@ -1,6 +1,8 @@
 Embodied Energy Calculation
 
-![image](https://github.com/user-attachments/assets/69c131ef-0d1c-4c9b-8e6c-1687200860b9)
+![image](https://github.com/user-attachments/assets/9987e037-9cbb-43b8-be33-f70a8f99d0a1)
+
+![image](https://github.com/user-attachments/assets/c4591b9e-e813-43aa-b6a5-4f86a593c9b0)
 
 
 MSBS CALCULATIONS
